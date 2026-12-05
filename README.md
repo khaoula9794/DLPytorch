@@ -157,33 +157,6 @@ A simple many-to-one RNN for regression:
 
 ---
 
-## Getting Started
-
-### Run on Google Colab 
-
-1. Click the **Open in Colab** badge next to the project you want.
-2. Enable a GPU: `Runtime > Change runtime type > Hardware accelerator > GPU`.
-
-No API key is needed. Datasets are either downloaded inside the notebook or uploaded manually to Colab when the notebook says so.
-
-### Run locally
-
-```bash
-git clone https://github.com/khaoula9794/DLPytorch.git
-cd DLPytorch
-pip install torch torchvision numpy pandas matplotlib scikit-learn jupyter
-jupyter notebook
-```
-
-## Requirements
-
-- Python 3.9+
-- PyTorch and torchvision
-- NumPy, Pandas, Matplotlib, scikit-learn
-- Jupyter Notebook (only for local use)
-
-On Colab, all of these are preinstalled.
-
 ## Acknowledgements
 
 Based on the online deep learning course by **Warsh Academy**.
