@@ -19,7 +19,7 @@ These projects were developed while following an online deep learning course fro
 
 | # | Project | Model | Task | Notebook |
 |---|---------|-------|------|----------|
-| 1 | Dry Bean Classification | MLP | Multi-class classification (7 classes) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/khaoula9794/DLPytorch/blob/main/dry_beans.ipynb) |
+| 1 | Dry Bean Classification | MLP | Multi-class classification (7 classes) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-2nCEd7t2LQ03RzKYI-KigGME2jLPSgn) |
 | 2 | Lung and Colon Cancer Detection | CNN | Image classification (5 classes) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/khaoula9794/DLPytorch/blob/main/lung_colon_cancer.ipynb) |
 | 3 | Temperature Prediction | RNN | Time-series regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/khaoula9794/DLPytorch/blob/main/temperature_rnn.ipynb) |
 
