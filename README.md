@@ -35,7 +35,7 @@ A classification model for seven registered varieties of dry beans, based on the
 
 Images of 13,611 grains of 7 different registered dry beans were captured with a high-resolution camera. The images went through segmentation and feature extraction, producing 16 features per grain (10 useful features).
 
-- **Source:** [Beans Classification on Kaggle](https://www.kaggle.com/datasets/josegarban/beans-classification)
+- **Source:** [Beans Classification on Kaggle](https://www.kaggle.com/datasets/sansuthi/dry-bean-dataset)
 
 ### Architecture
 
