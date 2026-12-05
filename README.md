@@ -20,8 +20,8 @@ These projects were developed while following an online deep learning course fro
 | # | Project | Model | Task | Notebook |
 |---|---------|-------|------|----------|
 | 1 | Dry Bean Classification | MLP | Multi-class classification (7 classes) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-2nCEd7t2LQ03RzKYI-KigGME2jLPSgn) |
-| 2 | Lung and Colon Cancer Detection | CNN | Image classification (5 classes) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/khaoula9794/DLPytorch/blob/main/lung_colon_cancer.ipynb) |
-| 3 | Temperature Prediction | RNN | Time-series regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/khaoula9794/DLPytorch/blob/main/temperature_rnn.ipynb) |
+| 2 | Lung and Colon Cancer Detection | CNN | Image classification (5 classes) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1poEF3ROmcEZ5RwPStNDBIXrCkS_1EBQ_#scrollTo=FQNVJeYc50vo) |
+| 3 | Temperature Prediction | RNN | Time-series regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/14uwUyZyGc6A7vK5XiVU6HuYdtUak_ma5) |
 
 > Update the notebook file names in the badge links above to match the actual files in the repository.
 
