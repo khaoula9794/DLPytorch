@@ -190,4 +190,4 @@ Based on the online deep learning course by **Warsh Academy**.
 
 ## Author
 
-**Your Name**: AI Engineering student at USTHB, Algiers, Algeria.
+**Aid Khaoula**: AI Engineering student at USTHB, Algiers, Algeria.
